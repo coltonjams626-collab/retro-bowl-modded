@@ -1,0 +1,31 @@
+#nfl-scorebug {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #101820;
+  color: white;
+  border-top: 4px solid #008b95;
+  padding: 10px 18px;
+  font-family: Arial, sans-serif;
+  z-index: 99999;
+  border-radius: 5px;
+}
+
+.nfl-team {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nfl-team strong {
+  font-size: 22px;
+}
+
+.nfl-game-info {
+  color: #55d6d2;
+  font-weight: bold;
+} 
